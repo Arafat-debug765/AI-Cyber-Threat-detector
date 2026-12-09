@@ -12,6 +12,9 @@ dist/
 # the signature worthless: anyone could forge a model this app would load.
 .secrets/
 *.key
+# `*.key` does not match these bare names, and both were once committed (finding 26).
+/k
+/key
 .env
 
 # Project artefacts — regenerate, don't commit
